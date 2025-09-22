@@ -1,0 +1,3 @@
+org.springframework.test.context.ContextCustomizerFactory = \
+    com.main.auth.config.SqlTestContainersSpringContextCustomizerFactory,com.\
+    main.auth.config.RedisTestContainersSpringContextCustomizerFactory

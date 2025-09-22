@@ -1,0 +1,33 @@
+{
+  "generator-jhipster": {
+    "applicationType": "microservice",
+    "authenticationType": "jwt",
+    "baseName": "authService",
+    "buildTool": "maven",
+    "cacheProvider": "redis",
+    "clientFramework": "no",
+    "clientTestFrameworks": null,
+    "clientTheme": null,
+    "creationTimestamp": 1758525965388,
+    "databaseType": "sql",
+    "devDatabaseType": "postgresql",
+    "enableHibernateCache": true,
+    "enableTranslation": false,
+    "entities": [],
+    "feignClient": true,
+    "jhipsterVersion": "8.11.0",
+    "jwtSecretKey": "YzdlNTIxYzgwMTM3ZjJiZDc3YjA0OWYxOTI5ZTAwMzg1Y2NkY2RiMGY1NmM0MjU2ZWJhNjQ2M2RiZmFmOGE0MjgxMjdmMjc1N2YzZGJkYjMyNjFkZWNhZDhiZTgyMjRlZmMwZDRiYjVmOWMzOTgzNjk3NGJkMzQ5MDFmYWRmYTY=",
+    "microfrontend": null,
+    "microfrontends": [],
+    "nativeLanguage": "en",
+    "packageName": "com.main.auth",
+    "prodDatabaseType": "postgresql",
+    "reactive": false,
+    "serverPort": "8085",
+    "serviceDiscoveryType": "eureka",
+    "skipClient": true,
+    "syncUserWithIdp": null,
+    "testFrameworks": [],
+    "withAdminUi": null
+  }
+}
